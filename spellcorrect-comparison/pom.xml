@@ -28,7 +28,7 @@
 		<dependency>
 			<groupId>org.elasticsearch</groupId>
 			<artifactId>elasticsearch</artifactId>
-			<version>5.4.0</version>
+			<version>8.19.8</version>
 		</dependency>
 		<dependency>
 			<groupId>de.cxp</groupId>
